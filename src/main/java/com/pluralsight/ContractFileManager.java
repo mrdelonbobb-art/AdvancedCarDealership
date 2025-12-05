@@ -2,6 +2,8 @@ package com.pluralsight;
 
 import java.io.BufferedWriter;
 import java.io.FileWriter;
+import java.io.IOException;
+
 
 public class ContractFileManager {
     private static final String FILE_NAME = "src/main/resources/contracts.csv";
@@ -33,4 +35,4 @@ public class ContractFileManager {
         }
     }
 }
-}
+

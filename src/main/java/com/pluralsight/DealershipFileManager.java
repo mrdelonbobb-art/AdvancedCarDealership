@@ -1,5 +1,8 @@
 package com.pluralsight;
 
+import java.io.*;
+import java.util.ArrayList;
+
 public class DealershipFileManager {
 
     // File path where vehicle data is stored

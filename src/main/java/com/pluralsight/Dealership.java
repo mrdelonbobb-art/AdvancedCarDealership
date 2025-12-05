@@ -1,5 +1,7 @@
 package com.pluralsight;
 
+import java.util.ArrayList;
+
 public class Dealership {
     // Basic information about the dealership
     private String name;
